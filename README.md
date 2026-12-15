@@ -12,7 +12,7 @@ locust-performance-test/
 │   └── workflows/
 │       └── performance.yml
 ├── reference/
-│   └── <skenario-sumber>.jmx
+│   └── triv-web-stress-test.jmx
 ├── reports/
 ├── tests/
 │   └── check_migration.py
