@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "Target URL (contoh: https://staging.contoh.id)"
+        description: "Target URL (contoh: https://cihuy.triv.id)"
         required: true
         type: string
       users:
