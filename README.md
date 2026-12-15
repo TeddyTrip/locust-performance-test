@@ -121,7 +121,7 @@ Tidak ada validasi isi halaman (DOM / konten HTML): Validasi saat ini berfokus p
 
 mkdir -Force reports | Out-Null
 python -m locust -f locustfile.py --headless `
-  -H [https://target-kamu.id](https://target-kamu.id) `
+  -H [https://target-kamu.id](https://cihuy.triv.id) `
   -u 10 `
   -r 0.3333333333333333 `
   -t 60s `
